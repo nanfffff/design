@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Light Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Focus Light Timer</h1>
+    <p class="subtitle">A tiny traffic-light timer for study, work, and classroom routines.</p>
+
+    <section class="timer" aria-label="Timer">
+      <div class="lights" aria-hidden="true">
+        <span id="light-red" class="light red"></span>
+        <span id="light-yellow" class="light yellow"></span>
+        <span id="light-green" class="light green"></span>
+      </div>
+      <div>
+        <div id="display" class="display">25:00</div>
+        <div id="status" class="status">Ready</div>
+        <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+      </div>
+    </section>
+
+    <section class="presets" aria-label="Preset durations">
+      <button data-minutes="5">5 min</button>
+      <button data-minutes="15">15 min</button>
+      <button data-minutes="25" class="active">25 min</button>
+      <button data-minutes="45">45 min</button>
+    </section>
+
+    <section class="custom">
+      <label for="minutes">Custom minutes</label>
+      <input id="minutes" type="number" min="1" max="999" value="25">
+      <button id="set-custom" type="button">Set</button>
+    </section>
+
+    <section class="controls">
+      <button id="start-pause" class="primary" type="button">Start</button>
+      <button id="reset" type="button">Reset</button>
+    </section>
+  </main>
+  <script src="timer.js"></script>
+</body>
+</html>
